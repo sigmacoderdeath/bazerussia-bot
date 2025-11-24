@@ -5,7 +5,7 @@ from telegram.ext import Application, CommandHandler, MessageHandler, CallbackQu
 # Настройки бота
 BOT_TOKEN = "8599339667:AAG_kPxsETqipJh85h0hThHuc3mQdpb68BA"
 CHANNEL_USERNAME = "@bazerussiarp"  # без @
-PRIVATE_CHANNEL_LINK = "https://t.me/+ju5d8m74qwE1ZmIy"
+PRIVATE_CHANNEL_LINK = "https://t.me/+5H8FOWT7RwhhZjU6"
 ADMIN_ID = 7621939724
 
 # Настройка логирования
